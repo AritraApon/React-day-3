@@ -1,4 +1,3 @@
-
 # React Props Practice 🚀
 
 এই প্রজেক্টে আমি React-এর **props** নিয়ে বিভিন্ন প্র্যাকটিস করেছি। প্রতিটি problem আমাকে নতুন concept শিখিয়েছে।  
